@@ -1,2 +1,2 @@
 # Study-html
-penerapan ngoding menggunakan html jos
+Penerapan ngoding menggunakan html (literally html-nya doang njir awokwaok)
